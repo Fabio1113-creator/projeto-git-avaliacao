@@ -1,4 +1,4 @@
-# Cardápio Especial de Promoção
+# Cardápio Exclusivo Delivery
 - X-Burger Tradicional
 - Batata Frita Crocante
 - Suco Natural de Laranja
